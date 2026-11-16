@@ -105,6 +105,20 @@
       "autograder": "default",
       "feedback_pr": true,
       "submission_mode": "tag"
+    },
+    {
+      "slug": "lab08",
+      "name": "Laboratorul 8: Fișiere, argumente și erori",
+      "description": "Citești măsurători dintr-un fișier și tratezi erorile.",
+      "template": {
+        "owner": "tuiasi-lab",
+        "repo": "programarea-c-i-lab08-starter",
+        "branch": "main"
+      },
+      "mode": "individual",
+      "autograder": "default",
+      "feedback_pr": true,
+      "submission_mode": "tag"
     }
   ]
 }
