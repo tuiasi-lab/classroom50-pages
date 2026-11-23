@@ -119,6 +119,21 @@
       "autograder": "default",
       "feedback_pr": true,
       "submission_mode": "tag"
+    },
+    {
+      "slug": "lab09",
+      "name": "Laboratorul 9: Module, antete și linkare",
+      "description": "Construiești un modul pentru actuator, cu API public și loturi tranzacționale.",
+      "template": {
+        "owner": "tuiasi-lab",
+        "repo": "programarea-c-i-lab09-starter",
+        "branch": "main"
+      },
+      "mode": "individual",
+      "autograder": "default",
+      "feedback_pr": true,
+      "locked": true,
+      "submission_mode": "tag"
     }
   ]
 }
