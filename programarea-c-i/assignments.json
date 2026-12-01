@@ -133,6 +133,21 @@
       "autograder": "default",
       "feedback_pr": true,
       "submission_mode": "tag"
+    },
+    {
+      "slug": "lab10",
+      "name": "Laboratorul 10: Colecții dinamice",
+      "description": "Vector dinamic, sortare și frecvențele ID-urilor.",
+      "template": {
+        "owner": "tuiasi-lab",
+        "repo": "programarea-c-i-lab10-starter",
+        "branch": "main"
+      },
+      "mode": "individual",
+      "autograder": "default",
+      "feedback_pr": true,
+      "locked": true,
+      "submission_mode": "tag"
     }
   ]
 }
