@@ -147,6 +147,21 @@
       "autograder": "default",
       "feedback_pr": true,
       "submission_mode": "tag"
+    },
+    {
+      "slug": "lab11",
+      "name": "Laboratorul 11: Jurnal de misiune",
+      "description": "Structuri, invarianti și loturi tranzacționale.",
+      "template": {
+        "owner": "tuiasi-lab",
+        "repo": "programarea-c-i-lab11-starter",
+        "branch": "main"
+      },
+      "mode": "individual",
+      "autograder": "default",
+      "feedback_pr": true,
+      "locked": true,
+      "submission_mode": "tag"
     }
   ]
 }
